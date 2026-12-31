@@ -68,19 +68,6 @@ Found a bug? Post the aircraft, weapon, a screenshot and your `UE4SS.log`.
 
 ## Changelog
 
-| Version | Changes |
-| --- | --- |
-| 4.18 | HUD and RWR tones locked to the F/A-18C, E, F and EA-18G. FA18RWR now needs this version or later. |
-| 4.17 | Radar, closure speed and range lined up with angle of attack, Mach and G. |
-| RWR first release | F/A-18 tones replace AC8's missile warning tones. |
-| 4.14 – 4.16 | Angle of attack, Mach and G moved lower, made smaller and spaced apart. |
-| 4.13 | Fixed the game's box still showing on the selected target. |
-| 4.12 | Lock circle now follows the game's lock. Missile range now comes from the game. |
-| 4.7 – 4.11 | Added AIM-9M mode for MSL, against air targets only. |
-| 4.4 – 4.6 | Added AIM-9X mode for QAAM, with a tracking diamond and lock circle. |
-| 4.3 | Added VISUAL mode for when there is no air target. |
-| 4.0 – 4.2 | Added the SHOOT cue and refined the off-nose arrow. |
-| 3.0 – 3.2 | First version: AIM-120 symbology with Mach, angle of attack and G. HUD toggle moved from F8 to F6. |
 
 ## Credits
 
